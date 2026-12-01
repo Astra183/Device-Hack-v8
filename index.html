@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ASTRA X — 3D Admin Core</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+ 
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="bg-grid"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Main -->
+    <main class="admin-wrapper">
+
+        <!-- Top Header -->
+        <header class="topbar">
+
+            <div class="brand">
+                <div class="brand-icon">AX</div>
+
+                <div>
+                    <h1>ASTRA X</h1>
+                    <span>GLOBAL DECRYPTING SOFTWARE</span>
+                </div>
+            </div>
+
+            <div class="system-state">
+                <span class="live-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+        </header>
+
+
+        <!-- 3D Main Area -->
+        <section class="main-grid">
+
+            <!-- LEFT 3D CORE -->
+            <div class="core-panel">
+
+                <div class="panel-title">
+                    <span>◈</span>
+                    LIVE CONTROL HACK
+                </div>
+
+                <div class="core-stage">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="core">
+                        <div class="core-light"></div>
+                        <div class="core-text">ASTRA</div>
+                    </div>
+
+                    <div class="node node-1"></div>
+                    <div class="node node-2"></div>
+                    <div class="node node-3"></div>
+                    <div class="node node-4"></div>
+
+                </div>
+
+                <div class="core-info">
+
+                    <div>
+                        <small>STATUS</small>
+                        <strong id="coreStatus">CONNECTED</strong>
+                    </div>
+
+                    <div>
+                        <small>ENCRYPTION</small>
+                        <strong>AES-256</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CONTROL -->
+            <div class="control-panel">
+
+                <div class="panel-title">
+                    <span>◈</span>
+                    VICTAM DEVICE ACCESS 
+                </div>
+
+                <p class="description">
+                    Enter information to access.
+                </p>
+
+
+                <!-- Device -->
+                <div class="input-group">
+
+                    <label>
+                        <span>01</span>
+                        Server Upload document link
+                    </label>
+
+                    <div class="input-box">
+                        <span class="input-icon">▣</span>
+
+                        <input
+                            id="deviceName"
+                            type="text"
+                            maxlength="40"
+                            placeholder="Enter Server Link"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- IP -->
+                <div class="input-group">
+
+                    <label>
+                        <span>02</span>
+                        SERVER HOST/API KEY 
+                    </label>
+
+                    <div class="input-box">
+
+                        <span class="input-icon">⌁</span>
+
+                        <input
+                            id="ipAddress"
+                            type="text"
+                            inputmode="decimal"
+                            maxlength="45"
+                            placeholder="ENTER API KEY FOR ACCESS"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Button -->
+                <button id="unlockBtn" class="unlock-btn">
+
+                    <span class="btn-icon">⚡</span>
+
+                    <span>
+                        ENTER INFO/START PANNEL
+                    </span>
+
+                    <span class="arrow">→</span>
+
+                </button>
+
+
+                <!-- Status -->
+                <div class="status-box" id="statusBox">
+
+                    <span class="status-dot"></span>
+
+                    <div>
+                        <small>SYSTEM MESSAGE</small>
+
+                        <p>
+                            waiting Server credentials...
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Terminal -->
+                <div class="terminal">
+
+                    <div class="terminal-header">
+
+                        <span>
+                            SUDO SU TERMINAL
+                        </span>
+
+                        <div>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                    </div>
+
+                    <div id="terminalOutput">
+
+                        <p>&gt; System Loaded</p>
+                        <p>&gt; System ready</p>
+                        <p>&gt; Real device connection: <b>ON</b></p>
+                        <p>&gt; Awaiting command...</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Stats -->
+        <section class="stats">
+
+            <div class="stat-card cyan">
+                <span>NETWORK</span>
+                <strong>ONLINE</strong>
+                <small>SECURE CHANNEL</small>
+            </div>
+
+            <div class="stat-card purple">
+                <span>DEVICE LIMIT</span>
+                <strong>2</strong>
+                <small>ACCESS HACKED DEVICES</small>
+            </div>
+
+            <div class="stat-card green">
+                <span>ACCESS</span>
+                <strong id="accessCount">GRANTED</strong>
+                <small>HACKING SESSIONS</small>
+            </div>
+
+            <div class="stat-card red">
+                <span>LIVE ACCESS</span>
+                <strong>ENCRYPTED</strong>
+                <small>LIVE ACCESS</small>
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <span>
+                 SECURE CONNECTION
+            </span>
+
+            <span>
+                ANONCYBER X TOOLS
+            </span>
+
+            <span class="demo">
+                GHOST MODE
+            </span>
+
+        </footer>
+
+    </main>
+
+
+<div id="unlockOverlay" class="unlock-overlay">
+
+    <div class="unlock-card">
+
+        <div class="unlock-top">
+            <span class="access-dot"></span>
+           
+            <span class="demo-tag">V 4.7</span>
+        </div>
+
+        <div class="unlock-icon">
+            <div class="unlock-ring ring-a"></div>
+            <div class="unlock-ring ring-b"></div>
+            <div class="unlock-core"></div></div>
+
+        
+
+        <div class="session-status">
+            <span>●</span>
+             DENIED 
+        </div>
+
+        <div class="access-info">
+
+            <div class="info-card cyan-card">
+                <small>DEVICE</small>
+                    <!--Tab to edit-->
+                </tag>
+                <strong id="unlockDevice">---</strong>
+            </div>
+
+            <div class="info-card purple-card">
+                <small>APPLICATIONS</small>
+                <strong id="unlockIP">---</strong>
+            </div>
+
+            <div class="info-card green-card">
+                <small>AUTH STATUS</small>
+                <strong>NOT VERIFIED</strong>
+            </div>
+
+            <div class="info-card yellow-card">
+                <small>MODE</small>
+                <strong>SU</strong>
+            </div>
+
+        </div>
+
+        <div class="unlock-terminal">
+
+            <div class="terminal-line">
+                <span>[SYSTEM]</span>
+                Error
+            </div>
+
+            <div class="terminal-line">
+                <span>[CORE]</span>
+                Error
+            </div>
+
+            <div class="terminal-line">
+                <span>[NETWORK]</span>
+                 Error 
+            </div>
+
+            <div class="terminal-line">
+                <span>[STATUS]</span>
+                Error 
+            </div>
+
+        </div>
+
+        <div class="unlock-actions">
+
+            <button
+                class="admin-btn"
+                onclick="closeUnlockScreen()">
+
+                <span>←</span>
+                EXIT
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+        
+        <div class="unlock-actions">
+    <button class="admin-btn"
+        onclick="window.open('https://wa.me/923297427024?text=HELLO%20LARAIB%20ALI', '_blank')">
+
+        <span>←</span> VICTIM INFO
+    </button>
+</div>
+        
+        <div class="simulation-note">
+              HACKING BY TEAM ASTRA+923283545270
+        </div>
+        
+    </div>
+    
+</div>
+
+        
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
